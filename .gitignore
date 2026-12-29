@@ -1,0 +1,6 @@
+# App-Objekte und private Relink-Pakete bleiben außerhalb des öffentlichen Repositorys.
+*-Relink-*
+*.o
+*.xcarchive/
+*.app/
+*.ipa

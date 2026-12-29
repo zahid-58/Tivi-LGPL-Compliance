@@ -1,23 +1,23 @@
 # Tivi-LGPL-Compliance
 
-Hier findest du die Bibliotheksquellen und die passenden Relink-Pakete für TiviMac und TiviOS. Damit kannst du eine kompatible eigene Version von VLCKit bauen und mit dem kompilierten Anwendungscode verbinden.
+Hier findest du die VLC-Bibliotheksquellen für TiviMac und TiviOS. Mit dem separat erhältlichen Relink-Paket kannst du eine kompatible eigene Version der Bibliothek mit der App verbinden.
 
-## Downloads
+## Bibliotheksquellen
 
-Öffne das [Release für VLCKit 3.7.5 · Bibliotheksbuild 1](https://github.com/zahid-58/Tivi-LGPL-Compliance/releases/tag/vlc-3.7.5-1). Lade das gemeinsame Quellpaket und die Datei für **deine App, Version und Buildnummer** herunter.
+Das [Release für VLCKit 3.7.5 · Bibliotheksbuild 1](https://github.com/zahid-58/Tivi-LGPL-Compliance/releases/tag/vlc-3.7.5-1) enthält die vollständigen Quellen, Änderungen und die Bauanleitung für beide Apps.
 
-| Paket | Datei |
-| --- | --- |
-| Bibliotheken für beide Apps | [VLC-Sources-3.7.5-1.tar](https://github.com/zahid-58/Tivi-LGPL-Compliance/releases/download/vlc-3.7.5-1/VLC-Sources-3.7.5-1.tar) |
-| TiviMac 2.1 · Build 2 · Apple Silicon und Intel | [TiviMac-Relink-2.1-2.tar.gz](https://github.com/zahid-58/Tivi-LGPL-Compliance/releases/download/vlc-3.7.5-1/TiviMac-Relink-2.1-2.tar.gz) |
-| TiviOS 2.6 · Build 34 · iPhone | [TiviOS-Relink-2.6-34.tar.gz](https://github.com/zahid-58/Tivi-LGPL-Compliance/releases/download/vlc-3.7.5-1/TiviOS-Relink-2.6-34.tar.gz) |
-| Prüfsummen | [SHA256SUMS](https://github.com/zahid-58/Tivi-LGPL-Compliance/releases/download/vlc-3.7.5-1/SHA256SUMS) |
+- [VLC-Sources-3.7.5-1.tar](https://github.com/zahid-58/Tivi-LGPL-Compliance/releases/download/vlc-3.7.5-1/VLC-Sources-3.7.5-1.tar)
+- [SHA256SUMS](https://github.com/zahid-58/Tivi-LGPL-Compliance/releases/download/vlc-3.7.5-1/SHA256SUMS)
 
-Das TiviOS-Paket gehört ausschließlich zu Build 34. Die ältere Ausgabe mit Buildnummer 33 verwendet eine andere Bibliothek. Die automatisch erzeugten GitHub-Archive „Source code“ enthalten nur die Dateien dieses Repositorys. Die vollständigen Bibliotheksquellen liegen in **VLC-Sources-3.7.5-1.tar**.
+Die automatisch erzeugten GitHub-Archive „Source code“ enthalten nur die Dateien dieses Repositorys. TiviOS 2.6 (Build 33) verwendet eine andere Bibliotheksversion.
+
+## Relink-Paket anfordern
+
+Die Relink-Pakete sind separat archiviert. Für die Zuordnung einer Anfrage benötigen wir App-Name, Version und Buildnummer. Die E-Mail-Adresse für Anfragen wird hier vor Auslieferung der neuen Builds ergänzt.
 
 ## Pakete verwenden
 
-1. Lade auch die Prüfsummen herunter. Führe im Downloadordner auf dem Mac `shasum -a 256 -c SHA256SUMS --ignore-missing` aus. Kontrolliere, dass für beide heruntergeladenen Archive `OK` erscheint.
+1. Lade das Quellarchiv und die Prüfsumme herunter. Führe im Downloadordner auf dem Mac `shasum -a 256 -c SHA256SUMS` aus. Prüfe, dass für das Quellarchiv `OK` erscheint. Vergleiche die Prüfsumme deines Relink-Pakets mit der Auskunft zu deiner Anfrage.
 2. Entpacke die beiden Archive. Im Ordner `VLC-Sources-3.7.5-1` erläutert `README.md` die Voraussetzungen, die Patches und eigene Änderungen über `VLC_EDIT_SOURCES`. Der Build benötigt einen Apple-Silicon-Mac mit Xcode und weiteren dort genannten Werkzeugen.
 3. Führe im Quellordner `bash build.sh mac` für TiviMac oder `bash build.sh ios` für TiviOS aus.
 4. Öffne den entpackten Relink-Ordner und lies `README.txt`. Rufe dort `bash relink.sh /absoluter/Pfad/VLCKit.xcframework` für TiviMac oder `bash relink.sh /absoluter/Pfad/MobileVLCKit.xcframework` für TiviOS auf. Das Ergebnis liegt im neuen Ordner `Relink.*`.
