@@ -13,7 +13,13 @@ Die automatisch erzeugten GitHub-Archive „Source code“ enthalten nur die Dat
 
 ## Relink-Paket anfordern
 
-Die Relink-Pakete sind separat archiviert. Für die Zuordnung einer Anfrage benötigen wir App-Name, Version und Buildnummer. Die E-Mail-Adresse für Anfragen wird hier vor Auslieferung der neuen Builds ergänzt.
+**Schriftliches Angebot nach § 6c der GNU LGPL 2.1**
+
+Wenn du TiviMac oder TiviOS erhalten hast, stellen wir dir auf Anfrage kostenlos die vollständigen, maschinenlesbaren Quellen der verwendeten LGPL-Bibliotheken einschließlich unserer Änderungen sowie die passenden Objektdateien der App, Ressourcen, Skripte und Anleitungen bereit. Damit kannst du die Bibliotheken ändern und die App mit ihnen neu verlinken.
+
+Dieses Angebot gilt für mindestens drei Jahre ab Erhalt deiner App-Kopie. Bitte nenne in deiner E-Mail die App, Version und Buildnummer.
+
+Schreibe an [muzafistudio@gmail.com](mailto:muzafistudio@gmail.com).
 
 ## Pakete verwenden
 
